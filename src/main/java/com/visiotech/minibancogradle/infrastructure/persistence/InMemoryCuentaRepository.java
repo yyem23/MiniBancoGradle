@@ -10,6 +10,7 @@ import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 
 
+@Repository
 public class InMemoryCuentaRepository implements CuentaRepository {
 
     private final Map<UUID, Cuenta> cuentas = new ConcurrentHashMap<>();
