@@ -1,4 +1,4 @@
-package com.visiotech.minibancogradle.infrastructure.persistence.web;
+package com.visiotech.minibancogradle.infrastructure.web;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
