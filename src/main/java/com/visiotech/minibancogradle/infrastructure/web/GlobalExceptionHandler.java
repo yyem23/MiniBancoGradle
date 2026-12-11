@@ -1,4 +1,4 @@
-package com.visiotech.minibancogradle.infrastructure.persistence.web;
+package com.visiotech.minibancogradle.infrastructure.web;
 
 import com.visiotech.minibancogradle.domain.exception.CuentaNoEncontradaException;
 import com.visiotech.minibancogradle.domain.exception.SaldoInsuficienteException;
