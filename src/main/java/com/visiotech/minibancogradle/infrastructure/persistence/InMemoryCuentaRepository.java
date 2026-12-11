@@ -2,7 +2,6 @@ package com.visiotech.minibancogradle.infrastructure.persistence;
 
 import com.visiotech.minibancogradle.domain.model.Cuenta;
 import com.visiotech.minibancogradle.domain.repository.CuentaRepository;
-import org.springframework.stereotype.Repository;
 
 import java.util.Map;
 import java.util.Optional;
@@ -10,7 +9,6 @@ import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 
 
-@Repository
 public class InMemoryCuentaRepository implements CuentaRepository {
 
     private final Map<UUID, Cuenta> cuentas = new ConcurrentHashMap<>();
